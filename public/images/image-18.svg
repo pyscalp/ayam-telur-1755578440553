@@ -1,0 +1,14 @@
+<!-- public/images/hero_bg.svg -->
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#0000FF"/>
+<circle cx="100" cy="200" r="80" fill="#4B0082" opacity="0.1"/>
+<circle cx="1800" cy="800" r="120" fill="#8A2BE2" opacity="0.15"/>
+<path d="M0 600C300 400 600 700 900 600C1200 500 1500 800 1920 700V1080H0V600Z" fill="#4B0082" opacity="0.2"/>
+<path d="M0 700C250 550 500 850 750 750C1000 650 1250 950 1500 850C1750 750 1920 900 1920 900V1080H0V700Z" fill="#8A2BE2" opacity="0.1"/>
+<path d="M200 100L250 150L200 200L150 150L200 100Z" fill="#8A2BE2" opacity="0.3"/>
+<path d="M1700 900L1750 950L1700 1000L1650 950L1700 900Z" fill="#8A2BE2" opacity="0.3"/>
+<circle cx="500" cy="150" r="30" fill="#8A2BE2" opacity="0.2"/>
+<circle cx="1400" cy="950" r="40" fill="#4B0082" opacity="0.2"/>
+<path d="M100 800C150 750 200 850 250 800C300 750 350 850 400 800" stroke="#8A2BE2" stroke-width="2" opacity="0.3"/>
+<path d="M1500 200C1550 150 1600 250 1650 200C1700 150 1750 250 1800 200" stroke="#4B0082" stroke-width="2" opacity="0.3"/>
+</svg>
